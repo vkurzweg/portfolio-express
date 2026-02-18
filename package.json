@@ -35,7 +35,7 @@
   "license": "MIT",
   "dependencies": {
     "antd": "^2.9.3",
-    "bootstrap": "^3.3.7",
+    "bootstrap": "^5.0.0",
     "cloudinary-react": "^1.0.4",
     "material-ui": "^0.17.4",
     "react": "^15.4.2",
@@ -65,19 +65,19 @@
     "babel-runtime": "^6.20.0",
     "clean-webpack-plugin": "^0.1.15",
     "compression-webpack-plugin": "^0.4.0",
-    "css-loader": "^0.26.1",
+    "css-loader": "^7.1.4",
     "enzyme": "^2.7.0",
     "extract-text-webpack-plugin": "^1.0.1",
     "ignore-styles": "^5.0.1",
     "mocha": "^3.2.0",
-    "node-sass": "^4.3.0",
+    "node-sass": "^9.0.0",
     "react-addons-test-utils": "^15.4.2",
     "react-hot-loader": "^1.3.1",
     "redux-freeze": "^0.1.5",
-    "sass-loader": "^4.1.1",
+    "sass-loader": "^16.0.7",
     "style-loader": "^0.13.1",
-    "webpack": "^1.14.0",
-    "webpack-dev-server": "^1.16.2",
+    "webpack": "^5.105.2",
+    "webpack-dev-server": "^5.2.1",
     "whatwg-fetch": "^2.0.1"
   }
 }
